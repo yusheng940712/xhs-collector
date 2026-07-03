@@ -7,7 +7,7 @@
     "dev:server": "cd server && node index.js",
     "dev:client": "cd client && npx vite",
     "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
-    "build": "cd client && npx vite build && cp -r dist ../server/public",
+    "build": "cd client && npx vite build && mkdir -p ../server/public && cp -r dist/* ../server/public/",
     "start": "cd server && node index.js",
     "install:all": "npm install && cd server && npm install && cd ../client && npm install"
   },
