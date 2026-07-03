@@ -1,0 +1,23 @@
+{
+  "name": "xhs-collector-server",
+  "version": "1.0.0",
+  "description": "小红书采集平台后端",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "better-sqlite3": "^11.7.0",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.0",
+    "json2csv": "^5.0.7",
+    "node-cron": "^3.0.3",
+    "qrcode": "^1.5.4"
+  }
+}
