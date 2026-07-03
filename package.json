@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "小红书笔记采集与分析平台",
   "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "scripts": {
     "dev:server": "cd server && node index.js",
     "dev:client": "cd client && npx vite",
